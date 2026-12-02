@@ -19,7 +19,7 @@ El filtro por eje de la barra superior se aplica a todas las páginas.
 - `data/actividades.js`: actividades 2026 extraídas de la matriz de seguimiento.
 
 ## Fuente
-Matriz de seguimiento de la política y su relación con el Plan de Desarrollo Territorial. Corte: octubre de 2026.
+Matriz de seguimiento de la política y su relación con el Plan de Desarrollo Territorial. Corte: noviembre de 2026.
 
 ## Créditos
 Escudo de Tenjo: SajoR, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Escudo_de_Tenjo.svg), licencia [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/).

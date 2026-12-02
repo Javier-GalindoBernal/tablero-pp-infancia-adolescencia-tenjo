@@ -60,7 +60,7 @@ const estado=c=>c>=100?'Cumplida':'En avance';
 const ESTADOS=[['Cumplida',C.verde,'fa-circle-check'],['En avance',C.amarillo,'fa-circle-half-stroke']];
 
 const POB={hab:28000,share:25,grupos:[{eje:1,g:'Primera infancia',e:'0 a 5 años',w:2200/7000,b:1500,c:C.verde},{eje:2,g:'Infancia',e:'6 a 11 años',w:2400/7000,b:1900,c:C.amarillo},{eje:3,g:'Adolescencia',e:'12 a 17 años',w:2400/7000,b:1300,c:C.azul}],cuid:1600};
-const AT={nna:[['Día de la Niñez',4000,1],['Escuelas artísticas (IMCTT)',3600,2],['Escuelas deportivas (Inderten)',2000,2],['Ludoteca municipal',1286,1],['Festivales deportivos',1251,2],['Prevención del abuso sexual',1101,1],['Matrogimnasia',410,1],['CDI Tenjanito',79,1],['Bilingüismo',66,2],['Hogares comunitarios',52,1]],
+const AT={nna:[['Día de la Niñez',4000,1],['Escuelas artísticas (IMCTT)',3600,2],['Escuelas deportivas (Inderten)',2080,2],['Ludoteca municipal',1286,1],['Prevención del abuso sexual',1111,1],['Verificación de derechos (Comisaría)',383,1],['Escucha y orientación en salud mental',97,2],['Matrogimnasia',36,1],['CDI Tenjanito',79,1],['Bilingüismo',66,2],['Hogares comunitarios',52,1]],
  fam:[['Cuidadores en la Ludoteca',1309,1],['Madres gestantes y lactantes',416,1],['Semana de la Lactancia',124,1],['Grupo de orientación en lactancia',120,1],['Padres en encuentros de crianza',100,1],['Familias víctimas con apoyo nutricional',32,1],['Familias con kit para el bebé',28,1]]};
 const CATS=[['Atención integral','fa-house-chimney-user'],['Salud y nutrición','fa-heart-pulse'],['Formación y talleres','fa-chalkboard-user'],['Protección de derechos','fa-shield-heart'],['Cultura y deporte','fa-futbol'],['Infraestructura','fa-building']];
 const LOGROS=[
@@ -69,20 +69,29 @@ const LOGROS=[
  [1,'1.4','Atención integral','131','niños','CDI Tenjanito y hogares comunitarios','79 niños en el CDI Tenjanito y 52 en los hogares Mis Primeros Amiguitos, Ositos del Ocal y Esperanza.'],
  [1,'1.3','Salud y nutrición','416','madres','Talleres para gestantes y lactantes','27 talleres sobre signos de alarma, lactancia, primeros auxilios, estimulación temprana y hábitos saludables.'],
  [1,'1.3','Salud y nutrición','124','personas','Semana de la Lactancia Materna','Celebración del 3 al 6 de agosto, sala de lactancia en funcionamiento y articulación con el Banco de Leche de Zipaquirá.'],
- [1,'1.2','Salud y nutrición','2','jornadas','Vacunación nacional (PAI)','Jornadas del Programa Ampliado de Inmunizaciones y seguimiento de casos en SIVIGILA y MANGO.'],
- [1,'1.7','Protección de derechos','1.101','NNA','Prevención del abuso sexual infantil','33 espacios lúdico-pedagógicos y talleres con padres de los jardines sociales sobre rutas de atención.'],
+ [1,'1.2','Salud y nutrición','4','jornadas','Vacunación nacional (PAI)','Jornadas nacionales del Programa Ampliado de Inmunizaciones, una jornada de intensificación y seguimiento de casos en SIVIGILA y MANGO.'],
+ [1,'1.2','Salud y nutrición','691','atenciones','Estrategia AEIPI','Atención integrada a las enfermedades prevalentes de la infancia, por encima de la meta anual de 650.'],
+ [1,'1.2','Protección de derechos','383','verificaciones','Verificación de derechos','Procesos de la Comisaría de Familia para revisar el cumplimiento de la Ley 1098 y restablecer los derechos de niñas y niños.'],
+ [1,'1.7','Protección de derechos','1.111','NNA','Prevención del abuso sexual infantil','33 espacios lúdico-pedagógicos y talleres con padres de los jardines sociales sobre rutas de atención.'],
  [1,'1.1','Formación y talleres','100','padres e hijos','Encuentros de crianza','Encuentros en los jardines Pan de Azúcar y Chitasuga y campaña digital de crianza respetuosa.'],
- [1,'1.1','Protección de derechos','86','medidas','Red de atención y protección','La Comisaría de Familia mantiene la Ruta Integral de Atención aprobada y 86 medidas de protección familiar.'],
- [1,'1.6','Cultura y deporte','4.000','niñas y niños','Día de la Niñez','Celebración municipal en la Ludoteca y programa de matrogimnasia con 410 niños.'],
+ [1,'1.1','Protección de derechos','135','medidas','Red de atención y protección','La Comisaría de Familia mantiene la Ruta Integral de Atención aprobada y hace seguimiento a 135 medidas de protección.'],
+ [1,'1.1','Protección de derechos','158','conciliaciones','Conciliaciones para NNA','Conciliaciones de la Comisaría de Familia en 2026 en favor de niñas, niños y adolescentes.'],
+ [1,'1.3','Salud y nutrición','10','salas de lactancia','Certificación de salas de lactancia','Campaña para certificar salas de lactancia materna, grupo de orientación con 120 usuarias y articulación con el Banco de Leche de Zipaquirá.'],
+ [1,'1.6','Cultura y deporte','4.000','niñas y niños','Día de la Niñez','Celebración en la Ludoteca el 26 de mayo, celebración del Inderten en el segundo semestre y programa de matrogimnasia en los jardines infantiles.'],
  [1,'1.5','Protección de derechos','32','familias','Atención a familias víctimas','Talleres de reparación integral, conmemoración, feria de servicios y apoyos nutricionales.'],
  [2,'2.1','Formación y talleres','50','talleres','Convivencia y prevención del bullying','Talleres con estudiantes de las IED, 6 talleres para padres y un taller de primeros auxilios psicológicos para docentes.'],
- [2,'1.6','Cultura y deporte','3.600','NNA','Escuelas de formación artística','76 escuelas del IMCTT, más escuelas deportivas del Inderten con 2.000 niños.'],
+ [2,'1.6','Cultura y deporte','3.600','NNA','Escuelas de formación artística','76 escuelas del IMCTT, más 29 escuelas de formación deportiva del Inderten con 2.080 niñas, niños y adolescentes.'],
  [2,'2.4','Formación y talleres','66','niños','Programa de bilingüismo','Niveles Kids 1 y 2 para niñas y niños de 6 a 11 años del municipio.'],
  [2,'2.5','Protección de derechos','2','eventos','Manos Rojas y erradicación del trabajo infantil','Conmemoraciones con enfoque de derechos humanos y funcionamiento de la mesa JUME.'],
- [2,'1.6','Cultura y deporte','1.251','participantes','Festivales deportivos','Festivales de rondas, escolares y baby en BMX, fútbol y patinaje.'],
+ [2,'1.6','Cultura y deporte','23','festivales','Festivales deportivos y escolares','18 festivales de escuelas deportivas y 5 festivales escolares de preescolar, rondas y juegos municipales.'],
+ [2,'2.3','Cultura y deporte','180','salidas','Escuelas deportivas en competencia','Participación en competencias departamentales, nacionales e internacionales, vacaciones recreativas y programas de zumba e iniciación deportiva.'],
+ [2,'2.4','Atención integral','220','niñas y niños','Acceso a programas de atención integral','Transporte de estudiantes de las IED a programas de atención integral, al centro acuático y a la Ludoteca Municipal.'],
+ [2,'2.8','Salud y nutrición','97','personas','Centro de escucha','Orientación en salud mental, estrategia de prevención del suicidio del PIC y 5 actividades comunitarias de salud mental.'],
+ [2,'2.8','Protección de derechos','6','obras de títeres','Pepe la Lagartija','Obras para la prevención del abuso infantil y taller contra el abandono y la violencia con el mecanismo articulador.'],
  [3,'3.1','Formación y talleres','13','escuelas','Escuelas de padres','Pautas de crianza, comunicación asertiva, límites y vínculos familiares en las instituciones educativas.'],
  [3,'3.2','Salud y nutrición','5','talleres','Manejo emocional y unión familiar','Herramientas para que las familias reconozcan y gestionen sus emociones y fortalezcan la comunicación.'],
- [3,'3.9','Protección de derechos','21','talleres','Prevención del consumo de SPA','15 talleres con estudiantes y 6 con padres: toma de decisiones, presión de pares y autocuidado.']
+ [3,'3.9','Protección de derechos','152','talleres','Prevención del consumo de SPA','131 talleres de la estrategia de promoción y prevención (proyecto de vida, autoestima y habilidades para la vida), 15 con estudiantes de las IED, 6 con padres y campaña contra el vapeo.'],
+ [3,'3.6','Formación y talleres','20','espacios educativos','Derechos sexuales y reproductivos','Espacios con estudiantes, 4 jornadas de educación menstrual, 4 ferias educativas y orientación psicosocial a gestantes y lactantes.']
 ];
 const METAS=[['161','Alimentación escolar (PAE)','100 % de los estudiantes de las IED · 2.800 beneficiarios'],['250','Ludoteca Municipal','Funcionamiento al 100 % · 3.302 beneficiarios'],['252','Centros de Atención a la Primera Infancia','Funcionamiento y dotación · 235 beneficiarios'],['253','Prevención del embarazo adolescente','Campañas de proyecto de vida · 2.686 beneficiarios'],['268','Salud mental','Estrategia municipal · 6.230 beneficiarios'],['85','Comisaría de Familia','Atención integral en funcionamiento'],['258','Deporte escolar','4 eventos · 1.970 beneficiarios']];
 
@@ -167,7 +176,7 @@ function vInicio(v){
     ${kpi('','fa-clipboard-check',nAct,0,'','Actividades con avance reportado',100)}
   </div>
   <div class="row c111">
-    <div class="card"><div class="ch"><div><h3>Cumplimiento del plan de acción</h3><p>${e?e.nombre:'Promedio de las 49 acciones gestionadas'}</p></div></div><div class="chart sm" id="gauge"></div>
+    <div class="card"><div class="ch"><div><h3>Cumplimiento del plan de acción</h3><p>${e?e.nombre:'Promedio de las '+ALL_ACC.length+' acciones gestionadas'}</p></div></div><div class="chart sm" id="gauge"></div>
       <div class="hint"><i class="fa-solid fa-circle-info"></i>Aporte a la implementación total: <b style="color:var(--verde)">${pct(apo)}</b></div></div>
     <div class="card"><div class="ch"><div><h3>Mapa de la política</h3><p>Ejes y líneas con gestión en 2026 · tamaño según actividades</p></div><span class="hint"><i class="fa-solid fa-hand-pointer"></i>Clic para ver detalle</span></div><div class="chart sm" id="sun"></div></div>
     <div class="card"><div class="ch"><div><h3>Estado de las actividades</h3><p>${nAct} actividades con avance</p></div><span class="hint"><i class="fa-solid fa-hand-pointer"></i>Clic para explorar</span></div><div class="chart sm" id="dona"></div></div>

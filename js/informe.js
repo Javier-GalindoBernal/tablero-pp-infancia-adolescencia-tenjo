@@ -24,9 +24,9 @@ window.vInformes=function(v){
   v.innerHTML=`
   <div class="row c32">
     <div class="card">
-      <div class="ch"><div><h3>Configura el informe de avance</h3><p>El PDF se genera en tu navegador con los datos del tablero · vigencia 2026 (corte octubre)</p></div><span class="pill"><i class="fa-solid fa-file-pdf"></i> PDF</span></div>
+      <div class="ch"><div><h3>Configura el informe de avance</h3><p>El PDF se genera en tu navegador con los datos del tablero · vigencia 2026 (corte noviembre)</p></div><span class="pill"><i class="fa-solid fa-file-pdf"></i> PDF</span></div>
       <div class="inf-grid">
-        <label class="inf-f"><span>Vigencia</span><select class="sel" disabled><option>2026 (corte octubre)</option></select></label>
+        <label class="inf-f"><span>Vigencia</span><select class="sel" disabled><option>2026 (corte noviembre)</option></select></label>
         <label class="inf-f"><span>Curso de vida</span><select class="sel" id="iEje"><option value="0">Todos los cursos de vida</option>${T.EJES.map(e=>`<option value="${e.id}" ${e.id===st.eje?'selected':''}>${esc(e.nombre)} (${e.edad})</option>`).join('')}</select></label>
       </div>
       <div class="inf-pre"><span>Tipo de informe:</span><button class="chip" data-p="ejecutivo"><i class="fa-solid fa-bolt"></i>Ejecutivo</button><button class="chip on" data-p="completo"><i class="fa-solid fa-book-open"></i>Completo</button></div>
@@ -77,7 +77,7 @@ async function generar(o){
   const espacio=h=>{if(y+h>H-20)nueva()};
   function cabMini(){doc.setFillColor(...RGB.verde);doc.rect(0,0,W,16,'F');doc.addImage(esc64,'PNG',M,2.5,10,11.2,'escudo','FAST');
     doc.setTextColor(255,255,255);doc.setFont('helvetica','bold');doc.setFontSize(9.5);doc.text('Informe de avance · PP Primera Infancia, Infancia y Adolescencia',M+14,7.5);
-    doc.setFont('helvetica','normal');doc.setFontSize(8);doc.text(txt(`Alcaldía de Tenjo · Vigencia 2026 (corte octubre)${e?' · '+e.nombre:''}`),M+14,12);
+    doc.setFont('helvetica','normal');doc.setFontSize(8);doc.text(txt(`Alcaldía de Tenjo · Vigencia 2026 (corte noviembre)${e?' · '+e.nombre:''}`),M+14,12);
     franja(W-M-30,7,30)}
   function franja(x,yy,w){[RGB.verde,RGB.amarillo,RGB.azul].forEach((c,i)=>{doc.setFillColor(...c);doc.roundedRect(x+i*w/3,yy,w/3-1.5,1.6,.8,.8,'F')})}
   function h2(t,sub){espacio(18);doc.setTextColor(...RGB.verde);doc.setFont('helvetica','bold');doc.setFontSize(14);doc.text(txt(t),M,y);
@@ -99,7 +99,7 @@ async function generar(o){
   doc.addImage(esc64,'PNG',M,12,30,33.6,'escudo','FAST');
   doc.setTextColor(253,229,138);doc.setFont('helvetica','bold');doc.setFontSize(9);doc.text('ALCALDÍA DE TENJO · INFORME DE AVANCE',M+36,17);
   doc.setTextColor(255,255,255);doc.setFontSize(17);doc.text(doc.splitTextToSize('Política Pública de Primera Infancia, Infancia y Adolescencia',110),M+36,25);
-  doc.setFont('helvetica','normal');doc.setFontSize(11);doc.text(txt(`Vigencia 2026 · corte octubre${e?' · '+e.nombre+' ('+e.edad+')':''}`),M+36,47);
+  doc.setFont('helvetica','normal');doc.setFontSize(11);doc.text(txt(`Vigencia 2026 · corte noviembre${e?' · '+e.nombre+' ('+e.edad+')':''}`),M+36,47);
   doc.addImage(sec64,'JPEG',W-M-44,13,44,22.4,'secretaria','FAST');
   franja(W-M-44,40,44);
   doc.setTextColor(...RGB.gris);doc.setFontSize(8.5);doc.text(txt(`Generado el ${hoy} · Tablero de seguimiento de la política`),M,72);
@@ -114,7 +114,7 @@ async function generar(o){
 
   /* ---------- Resumen ---------- */
   if(o.sec.has('resumen')){
-    h2('Resumen ejecutivo',`Vigencia 2026 (corte octubre)${e?' · '+e.nombre:' · Todos los cursos de vida'}`);
+    h2('Resumen ejecutivo',`Vigencia 2026 (corte noviembre)${e?' · '+e.nombre:' · Todos los cursos de vida'}`);
     const k=[[T.pct(cum),'Cumplimiento del plan de acción'],[T.pct(apo),'Aporte a la implementación total'],[String(gest),`Acciones gestionadas en ${lins.length} líneas`],[String(actsV.length),'Actividades con avance'],['aprox. '+T.fmt(ben),e?'Beneficiarios de '+e.edad:'Niñas, niños y adolescentes beneficiados']];
     const bw=(CW-4*3)/5;espacio(26);
     k.forEach((it,i)=>{const x=M+i*(bw+3);if(i===0){doc.setFillColor(...RGB.verde)}else{doc.setFillColor(...RGB.suave)}doc.roundedRect(x,y,bw,23,2.5,2.5,'F');
@@ -123,7 +123,7 @@ async function generar(o){
     y+=29;
     const ord=T.EJES.slice().sort((a,b)=>b.cumpl-a.cumpl);
     const cumplidas=actsV.filter(a=>a.c>=100).length;
-    let s1=`En la vigencia 2026, con corte a octubre, el plan de acción ${e?'del curso de vida '+e.nombre+' ('+e.edad+')':'de la Política Pública de Primera Infancia, Infancia y Adolescencia'} alcanzó un cumplimiento de ${T.pct(cum)}, con ${gest} acciones gestionadas y ${actsV.length} actividades con avance reportado; ${cumplidas} de ellas alcanzaron el 100 % de lo programado. El aporte a la implementación total de ${e?'las '+tot+' acciones del curso de vida':'las '+tot+' acciones de la política'} es de ${T.pct(apo)}.`;
+    let s1=`En la vigencia 2026, con corte a noviembre, el plan de acción ${e?'del curso de vida '+e.nombre+' ('+e.edad+')':'de la Política Pública de Primera Infancia, Infancia y Adolescencia'} alcanzó un cumplimiento de ${T.pct(cum)}, con ${gest} acciones gestionadas y ${actsV.length} actividades con avance reportado; ${cumplidas} de ellas alcanzaron el 100 % de lo programado. El aporte a la implementación total de ${e?'las '+tot+' acciones del curso de vida':'las '+tot+' acciones de la política'} es de ${T.pct(apo)}.`;
     if(!e)s1+=` El curso de vida con mayor cumplimiento es ${ord[0].nombre} (${T.pct(ord[0].cumpl)}).`;
     s1+=' Varias actividades del segundo semestre continúan en ejecución, por lo que el cumplimiento debería aumentar al cierre de la vigencia.';
     para(s1);

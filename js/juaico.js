@@ -29,20 +29,26 @@ const CIFRAS=[
  [['tenjanito','hogares comunitarios','hogar comunitario'],'131','niñas y niños en el CDI Tenjanito y los hogares comunitarios','79 en el CDI Tenjanito y 52 en los hogares Mis Primeros Amiguitos, Ositos del Ocal y Esperanza.'],
  [['gestante','lactante'],'416','madres gestantes y lactantes en talleres','27 talleres sobre signos de alarma, lactancia, primeros auxilios, estimulación temprana y hábitos saludables.'],
  [['semana de la lactancia','lactancia materna'],'124','personas en la Semana de la Lactancia Materna','Celebración del 3 al 6 de agosto, sala de lactancia en funcionamiento y articulación con el Banco de Leche de Zipaquirá. Además, 120 personas en el grupo de orientación en lactancia.'],
- [['abuso sexual','abuso'],'1.101','niñas, niños y adolescentes en prevención del abuso sexual infantil','33 espacios lúdico-pedagógicos y talleres con padres de los jardines sociales sobre rutas de atención.'],
- [['dia de la ninez'],'4.000','niñas y niños en la celebración del Día de la Niñez','Celebración municipal en la Ludoteca; además, 410 niños en el programa de matrogimnasia.'],
- [['matrogimnasia'],'410','niñas y niños en el programa de matrogimnasia','Actividad que fortalece el vínculo entre madres, padres e hijos mediante el juego y el movimiento.'],
+ [['abuso sexual','abuso'],'1.111','niñas, niños y adolescentes en prevención del abuso sexual infantil','33 espacios lúdico-pedagógicos y talleres con padres de los jardines sociales sobre rutas de atención.'],
+ [['dia de la ninez'],'4.000','niñas y niños en la celebración del Día de la Niñez','Celebración en la Ludoteca el 26 de mayo y celebración del Inderten en el segundo semestre.'],
+ [['matrogimnasia'],'36','niñas y niños de los jardines infantiles en el programa de matrogimnasia','Actividad que fortalece el vínculo entre madres, padres e hijos mediante el juego y el movimiento.'],
  [['escuelas artisticas','escuelas de formacion artistica','imctt','artistic'],'3.600','niñas, niños y adolescentes en escuelas de formación artística','76 escuelas del Instituto Municipal de Cultura y Turismo (IMCTT).'],
- [['escuelas deportivas','inderten'],'2.000','niñas y niños en escuelas deportivas del Inderten','Además, 1.251 participantes en festivales deportivos de rondas, escolares y baby en BMX, fútbol y patinaje.'],
- [['festival'],'1.251','participantes en festivales deportivos','Festivales de rondas, escolares y baby en BMX, fútbol y patinaje.'],
+ [['escuelas deportivas','inderten'],'2.080','niñas, niños y adolescentes en las 29 escuelas de formación deportiva del Inderten','Además, 18 festivales de escuelas deportivas y 180 salidas a competencias departamentales, nacionales e internacionales.'],
+ [['festival'],'23','festivales deportivos y escolares','18 festivales de escuelas deportivas y 5 festivales escolares de preescolar, rondas y juegos municipales.'],
+ [['conciliaci'],'158','conciliaciones de la Comisaría de Familia en favor de NNA','Además, 383 verificaciones de derechos para el restablecimiento de derechos de niñas y niños.'],
+ [['verificacion de derechos','restablecimiento'],'383','verificaciones de derechos de la Comisaría de Familia','Procedimiento para revisar el cumplimiento de la Ley 1098 y restablecer derechos.'],
+ [['aeipi','enfermedades prevalentes'],'691','atenciones de la estrategia AEIPI','Por encima de la meta anual de 650 atenciones.'],
+ [['centro de escucha','suicidio'],'97','personas orientadas en el centro de escucha','Hace parte de la estrategia de prevención del suicidio y salud mental del PIC.'],
+ [['salidas','competencia'],'180','salidas de escuelas deportivas a competencias','Competencias departamentales, nacionales e internacionales.'],
+ [['sexual y reproductiv','menstrual'],'20','espacios educativos en derechos sexuales y reproductivos','Más 4 jornadas de educación menstrual y 4 ferias educativas.'],
  [['biling','ingles'],'66','niñas y niños en el programa de bilingüismo','Niveles Kids 1 y 2 para niñas y niños de 6 a 11 años.'],
  [['bullying','convivencia'],'50','talleres de convivencia y prevención del bullying','Con estudiantes de las IED, más 6 talleres para padres y un taller de primeros auxilios psicológicos para docentes.'],
- [['spa','sustancias','consumo'],'21','talleres de prevención del consumo de sustancias psicoactivas','15 con estudiantes y 6 con padres: toma de decisiones, presión de pares y autocuidado.'],
+ [['spa','sustancias','consumo'],'152','talleres de prevención del consumo de sustancias psicoactivas','131 de la estrategia de promoción y prevención, 15 con estudiantes de las IED y 6 con padres, además de una campaña contra el vapeo.'],
  [['escuela de padres','escuelas de padres'],'13','escuelas de padres con familias de adolescentes','Pautas de crianza, comunicación asertiva, límites y vínculos familiares. En primera infancia, 100 padres e hijos participaron en encuentros de crianza.'],
- [['medidas de proteccion','comisaria'],'86','medidas de protección familiar de la Comisaría de Familia','La Comisaría mantiene la Ruta Integral de Atención aprobada y en funcionamiento.'],
+ [['medidas de proteccion','comisaria'],'135','medidas de protección en seguimiento de la Comisaría de Familia','La Comisaría mantiene la Ruta Integral de Atención aprobada y en funcionamiento.'],
  [['victima'],'32','familias víctimas con apoyo nutricional','Talleres de reparación integral, conmemoración y feria de servicios.'],
  [['kit','bebe'],'28','familias con kit para el bebé','Apoyo a familias de primera infancia.'],
- [['vacuna','pai'],'2','jornadas nacionales de vacunación (PAI)','Programa Ampliado de Inmunizaciones y seguimiento de casos en SIVIGILA y MANGO.']
+ [['vacuna','pai'],'4','jornadas nacionales de vacunación (PAI)','Además, una jornada de intensificación y seguimiento de casos en SIVIGILA y MANGO.']
 ];
 
 /* ======================= ENTIDADES ======================= */
@@ -123,7 +129,7 @@ const ejeCol=id=>T().EJES[id-1].c;
 const kpis=arr=>`<div class="ia-kpis">${arr.map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('')}</div>`;
 const barras=rows=>`<div class="ia-bars">${rows.map(([l,v,c,extra])=>`<div class="ia-bar"><span class="ia-bl">${l}</span><span class="ia-bt"><i style="width:${Math.max(2,Math.min(100,v))}%;background:${c}"></i></span><b>${pct(v,v%1?1:0)}</b>${extra?`<small>${extra}</small>`:''}</div>`).join('')}</div>`;
 const nota=t=>`<p class="ia-nota"><i class="fa-solid fa-circle-info"></i> ${t}</p>`;
-const CTX='<span class="ia-ctx">Vigencia 2026 · corte octubre</span>';
+const CTX='<span class="ia-ctx">Vigencia 2026 · corte noviembre</span>';
 const accCorto=a=>{const t=(T().ACC[a]&&T().ACC[a].an)||'';let s=t.replace(/^lineamientos? de acci[oó]n (para|que|de)\s*/i,'').replace(/^(promover|realizar|implementar|garantizar|fortalecer)\s+/i,m=>m);s=s.charAt(0).toUpperCase()+s.slice(1);return s.length>78?s.slice(0,76).replace(/\s+\S*$/,'')+'…':s};
 const accNom=a=>`${a} ${esc(accCorto(a))}`;
 const linNom=l=>`${l} ${esc(T().LN[l][0])}`;
@@ -139,7 +145,7 @@ const H={
   return {html:`${CTX}<p>En <b>2026</b> el plan de acción de la política alcanza un cumplimiento de <b>${pct(t.G_CUMPL)}</b>, con <b>${t.ALL_ACC.length}</b> acciones gestionadas (${al100} de ellas al 100 %) y <b>${v.length}</b> actividades con avance, <b>${cumplidas}</b> ya cumplidas.</p>
    ${kpis([[pct(t.G_CUMPL),'cumplimiento'],[pct(t.G_APORTE),'aporte a la implementación total'],[String(t.ALL_ACC.length),'acciones gestionadas'],['≈ '+fmt(totBen()),'NNA beneficiados']])}
    ${barras(t.EJES.map(x=>[x.nombre+' <small>('+x.edad+')</small>',x.cumpl,x.c]))}
-   <p>El curso de vida con mayor cumplimiento es <b>${esc(ord[0].nombre)}</b> (${pct(ord[0].cumpl)}).</p>${nota('La vigencia 2026 tiene corte a octubre; varias actividades del segundo semestre siguen en ejecución.')}`,
+   <p>El curso de vida con mayor cumplimiento es <b>${esc(ord[0].nombre)}</b> (${pct(ord[0].cumpl)}).</p>${nota('La vigencia 2026 tiene corte a noviembre; varias actividades del segundo semestre siguen en ejecución.')}`,
    chips:['¿Cómo va primera infancia?','¿Cuáles son los principales logros?','¿Cuál es la población beneficiada?'],ir:{label:'Ver resumen en el tablero',ruta:'inicio'}}},
  eje(e){const t=T();
   if(e.linea){const L=t.LIN[e.linea];const x=t.ejeDe(+e.linea[0]);const alt=(e.lineasAlt||[]).filter(l=>t.LIN[l]);
@@ -173,7 +179,7 @@ const H={
   if(!L.length)return {html:`${CTX}<p>¡Buenas noticias! ${id?'En '+esc(t.ejeDe(id).nombre)+' t':'T'}odas las acciones con avance ya están al 100 %.</p>`,chips:['¿Cuáles son los principales logros?']};
   return {html:`${CTX}<p>Estas son las acciones con mayor oportunidad de avance para el cierre de 2026${id?' en '+esc(t.ejeDe(id).nombre):''}. Ya tienen gestión reportada y pueden completarse en el segundo semestre:</p>
    ${barras(L.map(a=>[accNom(a.a),a.c,ejeCol(a.e),`${a.acts.filter(z=>t.VIS(z)&&z.c<100).length} actividad(es) en avance`]))}
-   ${nota('Al corte de octubre, buena parte de estas actividades tiene programado el segundo semestre; su cumplimiento debería subir al cierre de la vigencia.')}`,
+   ${nota('Al corte de noviembre, buena parte de estas actividades tiene programado el segundo semestre; su cumplimiento debería subir al cierre de la vigencia.')}`,
    chips:[`¿Cómo va la acción ${L[0].a}?`,'¿Qué recomiendas priorizar?'],ir:{label:'Ver acciones en el tablero',eje:id||0,ruta:'avance'}}},
  mejores(e){const t=T();const id=e.eje;const n=e.n||5;
   const L=t.ALL_ACC.filter(a=>(!id||a.e===id)&&a.c>0).sort((a,b)=>b.c-a.c||b.acts.filter(t.VIS).length-a.acts.filter(t.VIS).length).slice(0,n);
@@ -186,7 +192,7 @@ const H={
   if(s2)items.push(`<b>Registrar la ejecución del segundo semestre</b> en ${s2} actividades que aún no la reportan, para reflejar el avance real al cierre.`);
   items.push('<b>Sostener los programas de mayor alcance</b>, como la Ludoteca, el Día de la Niñez, las escuelas artísticas y deportivas, y la prevención del abuso sexual infantil.');
   items.push('<b>Entregar el CDI La Punta</b>, que ampliará la atención de primera infancia en cerca de 100 cupos.');
-  items.push('<b>Ampliar el reporte de adolescencia</b>: sus 5 acciones gestionadas están al 100 %, y sumar más acciones de las líneas de salud, educación y participación aumentará el aporte a la implementación total.');
+  {const ad=t.EJES[2];items.push(`<b>Ampliar el reporte de adolescencia</b>: tiene ${ad.gest} de ${ad.acciones} acciones gestionadas con ${pct(ad.cumpl)} de cumplimiento; sumar acciones de las líneas de educación, cultura y participación aumentará el aporte a la implementación total.`)}
   return {html:`${CTX}<p>Con base en los datos de 2026, sugiero priorizar:</p><ol class="ia-ul">${items.map(i=>`<li>${i}</li>`).join('')}</ol>${nota('Son sugerencias automáticas a partir de los datos del tablero; deben validarse con el equipo de la política.')}`,
    chips:['¿Qué acciones tienen mayor oportunidad de avance?','¿Qué actividades siguen en avance?']}},
  poblacion(e){const P=T().POB;const nna=totBen();const obj=P.hab*P.share/100;
@@ -206,7 +212,7 @@ const H={
  semestre(){const t=T();const V=visAct();
   const r=t.EJES.map(x=>[x,V.filter(a=>a.e===x.id&&a.s1>0).length,V.filter(a=>a.e===x.id&&a.s2>0).length]);
   const t1=r.reduce((s,x)=>s+x[1],0),t2=r.reduce((s,x)=>s+x[2],0);
-  return {html:`${CTX}<p>En <b>2026</b>, <b>${t1}</b> actividades reportan ejecución en el primer semestre y <b>${t2}</b> en el segundo.</p><table class="ia-tbl"><tr><th>Curso de vida</th><th>Sem. 1</th><th>Sem. 2</th></tr>${r.map(([x,a,b])=>`<tr><td><span class="ia-dot" style="background:${x.c}"></span>${esc(x.nombre)}</td><td>${a}</td><td>${b}</td></tr>`).join('')}</table>${nota('El segundo semestre de 2026 está en curso (corte octubre).')}`,chips:['¿Qué actividades siguen en avance?']}},
+  return {html:`${CTX}<p>En <b>2026</b>, <b>${t1}</b> actividades reportan ejecución en el primer semestre y <b>${t2}</b> en el segundo.</p><table class="ia-tbl"><tr><th>Curso de vida</th><th>Sem. 1</th><th>Sem. 2</th></tr>${r.map(([x,a,b])=>`<tr><td><span class="ia-dot" style="background:${x.c}"></span>${esc(x.nombre)}</td><td>${a}</td><td>${b}</td></tr>`).join('')}</table>${nota('El segundo semestre de 2026 está en curso (corte noviembre).')}`,chips:['¿Qué actividades siguen en avance?']}},
  actividades(e){const t=T();const id=e.eje;const V=visAct().filter(a=>!id||a.e===id);
   const c=V.filter(a=>a.c>=100),p=V.filter(a=>a.c<100);
   const wantP=/avance|pendiente|ejecucion|faltan|curso|siguen/.test(e.q);
@@ -223,14 +229,14 @@ const H={
    return {html:`<p>La meta ${esc(e.meta)} no está entre las metas destacadas que respaldan la política en el tablero. Las metas destacadas son: ${M.map(m=>m[0]).join(', ')}.</p>`}}
   return {html:`<p>La política se articula con <b>34 metas de producto</b> del Plan de Desarrollo Territorial; <b>19</b> alcanzaron el 100 % de su meta anual en el último reporte consolidado (vigencia 2025), con recursos asociados por cerca de <b>$3.007 millones</b>.</p><p class="ia-sub">Metas cumplidas destacadas:</p><ul class="ia-ul">${M.map(m=>`<li><b>Meta ${m[0]} · ${esc(m[1])}:</b> ${esc(m[2])}</li>`).join('')}</ul>`,chips:['¿Qué dependencia tiene más actividades?'],ir:{label:'Ver Dependencias y PDT',ruta:'dependencias'}}},
  metodologia(){const t=T();return {html:`<p>Así se calcula el avance en el tablero:</p><ol class="ia-ul"><li><b>Actividad:</b> ejecución del semestre 1 + semestre 2 sobre lo programado, con un máximo de 100 %.</li><li><b>Acción:</b> promedio de sus actividades.</li><li><b>Cumplimiento del plan:</b> promedio de las acciones gestionadas en 2026 (${t.ALL_ACC.length}).</li><li><b>Aporte a la implementación total:</b> suma del cumplimiento de las acciones gestionadas sobre las ${t.TOTAL_ACC} acciones de la política. Peso de cada curso de vida: ${t.EJES.map(x=>`${esc(x.nombre)} ${pct(x.peso,2)}`).join(', ')}.</li></ol>`,chips:['¿Cuál es el aporte de 2026 a la implementación total?']}},
- estructura(){const t=T();return {html:`<p>La <b>Política Pública de Primera Infancia, Infancia y Adolescencia</b> de Tenjo se organiza en <b>3 cursos de vida</b>, <b>24 líneas estratégicas</b> y <b>${t.TOTAL_ACC} acciones</b>:</p><ul class="ia-ul">${t.EJES.map(x=>`<li><span class="ia-dot" style="background:${x.c}"></span><b>${esc(x.nombre)} (${x.edad})</b> · ${x.lineas} líneas · ${x.acciones} acciones · peso ${pct(x.peso,1)}<br><small>${Object.keys(t.LN).filter(k=>+k[0]===x.id).map(k=>k+' '+esc(t.LN[k][0])).join(' · ')}</small></li>`).join('')}</ul><p>El tablero hace seguimiento a la vigencia 2026 con corte a octubre.</p>`,chips:['Dame el avance de la línea estratégica 1.4','¿Cómo se calcula el avance?']}},
+ estructura(){const t=T();return {html:`<p>La <b>Política Pública de Primera Infancia, Infancia y Adolescencia</b> de Tenjo se organiza en <b>3 cursos de vida</b>, <b>24 líneas estratégicas</b> y <b>${t.TOTAL_ACC} acciones</b>:</p><ul class="ia-ul">${t.EJES.map(x=>`<li><span class="ia-dot" style="background:${x.c}"></span><b>${esc(x.nombre)} (${x.edad})</b> · ${x.lineas} líneas · ${x.acciones} acciones · peso ${pct(x.peso,1)}<br><small>${Object.keys(t.LN).filter(k=>+k[0]===x.id).map(k=>k+' '+esc(t.LN[k][0])).join(' · ')}</small></li>`).join('')}</ul><p>El tablero hace seguimiento a la vigencia 2026 con corte a noviembre.</p>`,chips:['Dame el avance de la línea estratégica 1.4','¿Cómo se calcula el avance?']}},
  informe(){return {html:`<p>Puedo llevarte a la página de <b>Informes PDF</b>, donde eliges el curso de vida y las secciones y descargas el informe de avance de 2026 en tamaño carta.</p>`,chips:['Redacta un texto con los resultados de 2026'],ir:{label:'Ir a Informes PDF',ruta:'informes'}}},
- fuente(){return {html:`<p>Los datos del tablero provienen de la <b>matriz de seguimiento de la Política Pública de Primera Infancia, Infancia y Adolescencia</b> del municipio de Tenjo y de su relación con el <b>Plan de Desarrollo Territorial</b>.</p><ul class="ia-ul"><li><b>Vigencia:</b> 2026.</li><li><b>Fecha de corte:</b> octubre de 2026; varias actividades del segundo semestre siguen en ejecución.</li><li><b>Población:</b> estimación sobre 28.000 habitantes, con un 25 % de población entre 0 y 17 años.</li></ul>`,chips:['¿Cómo se calcula el avance?','¿Cómo se estima la población beneficiada?']}},
+ fuente(){return {html:`<p>Los datos del tablero provienen de la <b>matriz de seguimiento de la Política Pública de Primera Infancia, Infancia y Adolescencia</b> del municipio de Tenjo y de su relación con el <b>Plan de Desarrollo Territorial</b>.</p><ul class="ia-ul"><li><b>Vigencia:</b> 2026.</li><li><b>Fecha de corte:</b> noviembre de 2026; varias actividades del segundo semestre siguen en ejecución.</li><li><b>Población:</b> estimación sobre 28.000 habitantes, con un 25 % de población entre 0 y 17 años.</li></ul>`,chips:['¿Cómo se calcula el avance?','¿Cómo se estima la población beneficiada?']}},
  cifra(e){const c=e.cifra;if(!c)return null;
   return {html:`<div class="ia-big"><b>${esc(c[1])}</b><span>${esc(c[2])}</span></div><p class="ia-sub">${esc(c[3])}</p>`,chips:['¿Cuál es la población beneficiada?','Busca actividades sobre '+c[0][0]]}},
  redactar(){const t=T();const v=visAct();const cumplidas=v.filter(a=>a.c>=100).length;const P=t.POB;const nna=totBen();
   const ord=t.EJES.slice().sort((a,b)=>b.cumpl-a.cumpl);const L=t.LOGROS.slice(0,5);
-  const txt=`La Política Pública de Primera Infancia, Infancia y Adolescencia del municipio de Tenjo registra en la vigencia 2026, con corte a octubre, un cumplimiento del ${pct(t.G_CUMPL)} en su plan de acción, con ${t.ALL_ACC.length} acciones gestionadas y ${v.length} actividades con avance, ${cumplidas} de ellas cumplidas al 100 %. El curso de vida con mayor desempeño es ${ord[0].nombre}, con ${pct(ord[0].cumpl)}. Entre los principales resultados se destacan: ${L.map(l=>`${l[5]} (${l[3]} ${l[4]})`).join('; ')}. La política llega aproximadamente a ${fmt(nna)} niñas, niños y adolescentes, cerca del ${pct(nna/(P.hab*P.share/100)*100,0)} de la población de 0 a 17 años, y a ${fmt(P.cuid)} padres, madres y cuidadores.`;
+  const txt=`La Política Pública de Primera Infancia, Infancia y Adolescencia del municipio de Tenjo registra en la vigencia 2026, con corte a noviembre, un cumplimiento del ${pct(t.G_CUMPL)} en su plan de acción, con ${t.ALL_ACC.length} acciones gestionadas y ${v.length} actividades con avance, ${cumplidas} de ellas cumplidas al 100 %. El curso de vida con mayor desempeño es ${ord[0].nombre}, con ${pct(ord[0].cumpl)}. Entre los principales resultados se destacan: ${L.map(l=>`${l[5]} (${l[3]} ${l[4]})`).join('; ')}. La política llega aproximadamente a ${fmt(nna)} niñas, niños y adolescentes, cerca del ${pct(nna/(P.hab*P.share/100)*100,0)} de la población de 0 a 17 años, y a ${fmt(P.cuid)} padres, madres y cuidadores.`;
   return {html:`<p>Este es un texto listo para usar en informes, presentaciones o comunicaciones:</p><div class="ia-texto">${esc(txt)}</div>`,copiar:txt,chips:['¿Cuáles son los principales logros?','¿Cuál es la población beneficiada?']}},
  buscar(e){const t=T();const terms=e.temas.length?e.temas:e.q.split(' ').filter(w=>w.length>4);
   const puntaje=(a,ts)=>{const s=norm(a.d+' '+a.r+' '+a.an);return ts.filter(k=>s.includes(k)).length};
